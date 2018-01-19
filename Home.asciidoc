@@ -1,0 +1,2 @@
+Welcome to the APP1.0 wiki!
+主要包括 数据库的schema信息、前后接口参数信息、业务流程图信息等
